@@ -1,6 +1,6 @@
 # Made this file so I could refer to it.
 
-Credit -> [Power Apps Patch Function With Sharepoint]("rezadorrani.com/index.php/2020/05/04/power-apps-patch-function-with-sharepoint)
+Credit -> [Power Apps Patch Function With Sharepoint](https://rezadorrani.com/index.php/2020/05/04/power-apps-patch-function-with-sharepoint)
 
 _The link above has more information, I only took the things I use frequently_
 
